@@ -66,12 +66,10 @@ Bằng chứng xóa secret (đã bỏ account ID khỏi ARN):
 
 ```text
 Name: day16/day16-2a202603451/llm-api-key/openai
-DeletionDate: 2026-12-30T21:13:52.888000+07:00
+DeletionDate: 2026-12-30T22:44:05.974000+07:00
 ```
 
-Như vậy stack CloudFormation, ECR, ECS, log group và VPC đã được xóa; secret đang ở trạng thái scheduled for deletion theo `DeletionDate` ở trên.
-
-> Sau L4, secret đã được `restore-secret` và tài nguyên được tạo lại. Phần này sẽ được cập nhật bằng kết quả dọn cuối cùng (`cleanup_ok` và `DeletionDate` mới).
+Như vậy stack CloudFormation, ECR, ECS, log group và VPC đã được xóa; secret đang ở trạng thái scheduled for deletion theo `DeletionDate` ở trên (đây là kết quả dọn sau cùng, sau khi đã khôi phục secret để làm L4).
 
 ## Phần tự chọn hoặc lỗi còn gặp
 
